@@ -1,9 +1,9 @@
 {
   "version": "1.13.1",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.1.zip",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.13.1.zip",
   "sha256": "24aec050da11b01a22a0a5ee94b63d326ad8407463c4e8f0382ef9f3f8719343",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.1.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.13.1.zip"
   ],
   "note": "过渡版本：更新清单与语音模型地址迁移至公开更新仓"
 }
