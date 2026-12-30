@@ -1,9 +1,9 @@
 {
-  "version": "1.13.4",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.4.zip",
-  "sha256": "33e408e3f1db6b49464ac54915ff211e3d95f9d5e0e5da12d2d34d8cef59345b",
+  "version": "1.13.5",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.5.zip",
+  "sha256": "40430bda71dfcb3eca9d7dca15da244b9cf430b58618845c2f74eecc78811750",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.4.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool-update/main/dedupe-tool-update-v1.13.5.zip"
   ],
   "note": "邮件回传授权码仅存本机配置，不随升级包下发"
 }
